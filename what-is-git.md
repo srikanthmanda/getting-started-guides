@@ -1,18 +1,22 @@
 # What is Git?
 
-- Git is a version management tool for text files. You add files to be tracked
+Git is:
+
+- A version management tool for text-based files: You add files to be tracked
   and record their versions. Git stores these versions as snapshots in the
   history. You can save different versions of your files at different times.
   You can consult the git history to revert to a previous state or even rewrite
   the history. In a way, git is like the save and undo features in your text
   editor and spreadsheet program, but for a collection of files, called a repo.
-- Git is a distributed system. It lets you maintain copies of your code in
-  multiple locations and has features to sync those copies in a robust manner.
-  Sort of like Google Drive/iCloud/OneDrive/Dropbox for your repo.
-- Git is a collaboration tool. Git can record multiple timelines—alternate
-  histories—for your files and it gives you ways to merge those histories,
-  including ways to resolve conflicts. This feature, together with its
-  distributed nature, allows you to collaborate with your team or others.
+
+- A distributed system: It lets you maintain copies of your code in multiple
+  locations and has features to sync those copies in a robust manner. Sort of
+  like Google Drive/iCloud/OneDrive/Dropbox for your repo.
+
+- A collaboration tool: Git can record multiple timelines—alternate histories—
+  for your files and it gives you ways to merge those histories, including ways
+  to resolve conflicts. This feature, together with its distributed nature,
+  allows you to collaborate with your team or others.
 
 These things make Git an essential item in the software development toolkit.
 
@@ -188,11 +192,11 @@ on which merge strategy you adopt:
 
 #### Summary
 
-| Strategy     | Branch Structure | Branch Commits | History    |
-| ------------ | ---------------- | -------------- | ---------- |
-| Merge        | Retained         | Retained       | Non-linear |
-| Rebase       | Lost             | Rewritten      | Linear     |
-| Squash Merge | Lost             | Lost           | Linear     |
+| Strategy     | Branch Structure | Branch Commits | History    | Used for                       |
+| ------------ | ---------------- | -------------- | ---------- | ------------------------------ |
+| Merge        | Retained         | Retained       | Non-linear | Preserving full commit history |
+| Squash Merge | Lost             | Lost           | Linear     | Keeping history consise        |
+| Rebase       | Lost             | Rewritten      | Linear     | Keeping history linear         |
 
 ### Remotes
 
@@ -312,12 +316,12 @@ updates the `HEAD` to point at the new commit.
 ## Working With Git
 
 Understanding the above concepts gives you a good mental model to get started
-with Git. Even if some of them are unclear, things will fall into place as you work
-more.
+with Git. Even if some of them are unclear, things will fall into place as you
+work more.
 
 ---
 
 Navigation:
 
-- [↑ Go to top](#git)
+- [↑ Go to top](#what-is-git)
 - [↩ Return to Index](README.md)
