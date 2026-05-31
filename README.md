@@ -5,4 +5,6 @@ and technologies.
 
 Here are the guides:
 
+- Git:
+  - [What is Git?](what-is-git.md)
 - [Markdown](markdown.md)
