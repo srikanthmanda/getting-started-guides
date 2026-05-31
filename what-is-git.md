@@ -1,5 +1,30 @@
 # What is Git?
 
+## Table of Contents
+
+- [Introduction](#introduction)
+- [Essential Concepts](#essential-concepts)
+  - [Repository](#repository)
+  - [Commits](#commits)
+  - [Branches](#branches)
+  - [Merging Branches](#merging-branches)
+    - [Merge Commit](#merge-commit)
+    - [Squash & Merge](#squash--merge)
+    - [Rebase](#rebase)
+    - [An Example](#an-example)
+    - [Summary](#summary)
+  - [`remote`](#remote)
+  - [`.gitignore`](#gitignore)
+  - [Working Directory](#working-directory)
+  - [Stash](#stash)
+  - [Leveling Up: States & Pointers](#leveling-up-states--pointers)
+  - [Staging Area](#staging-area)
+  - [`HEAD`](#head)
+  - [An Illustration of Work Areas](#an-illustration-of-work-areas)
+- [Working with Git](#working-with-git)
+
+## Introduction
+
 Git is:
 
 - A version management tool for text-based files: You add files to be tracked
@@ -106,7 +131,7 @@ State after merge commit:
     f1
   B----E
  /      \
-A---C----F---I
+A---C----F--I
  \         /
   D---G---H
       f2
@@ -198,19 +223,22 @@ on which merge strategy you adopt:
 | Squash Merge | Lost             | Lost           | Linear     | Keeping history consise        |
 | Rebase       | Lost             | Rewritten      | Linear     | Keeping history linear         |
 
-### Remotes
+### `remote`
 
-Remotes are versions of your repo that are not on your machine. Git enables you
-to synchronize changes between them. For example, you can push changes from your
-local repo to a remote repo and pull changes from your remote repo to your local
-repo. This is what enables the distributed nature of git.
+`remote` repos are copies of your repo that are on a remote machine. Git enables
+you to synchronize changes between them. For example, you can push changes from
+your local repo to a remote repo. You can also pull changes from your remote
+repo to your local repo. This is what enables the distributed nature of git.
 
 Some popular platforms to host your remote repos are GitHub, Codeberg, GitLab,
-Bitbucket. But you could host a remote repo on your own server too. Besides
+Bitbucket. But you could host a remote repo on your own machine too. Besides
 hosting your remote repo, the aforementioned platforms have additional features
 like Pull Requests, CI actions, bug trackers, and project management.
 
-A repo can have multiple remotes.
+A repo can have multiple remotes. But usually, one remote repo is treated as the
+canonical version—the source of truth. And by convention, that `remote` is
+named `origin`. When you clone a repo i.e., set up a new copy, git automatically
+adds the source as a `remote` named `origin`.
 
 ### .gitignore
 
@@ -302,7 +330,7 @@ updates the `HEAD` to point at the new commit.
 
 > [!TIP]
 > What is the use of "detached HEAD" mode?
-> Sometimes, you may want to see how your files looked like in the past. So you
+> Sometimes, you may want to view a previous version of your files. So you
 > checkout a commit instead of selecting a branch. Git updates your working
 > directory to match the state of that commit and you'll be able to see the
 > files as they were.
@@ -313,7 +341,7 @@ updates the `HEAD` to point at the new commit.
 [Working Directory] ==stage content==> [Staging Area/Index] ==commit==> [HEAD]
 ```
 
-## Working With Git
+## Working with Git
 
 Understanding the above concepts gives you a good mental model to get started
 with Git. Even if some of them are unclear, things will fall into place as you
